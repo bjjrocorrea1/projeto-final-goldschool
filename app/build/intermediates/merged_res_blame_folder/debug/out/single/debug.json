@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-xxhdpi_oldschool.webp.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-xxhdpi/oldschool.webp"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-hdpi_oldschool.webp.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-hdpi/oldschool.webp"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/layout_activity_frequencia_list.xml.flat",
+        "source": "com.example.goldschool.app-main-6:/layout/activity_frequencia_list.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/drawable_oldschool_background.xml.flat",
+        "source": "com.example.goldschool.app-main-6:/drawable/oldschool_background.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/layout_item_aluno_presenca.xml.flat",
+        "source": "com.example.goldschool.app-main-6:/layout/item_aluno_presenca.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/layout_activity_registrar_frequencia.xml.flat",
+        "source": "com.example.goldschool.app-main-6:/layout/activity_registrar_frequencia.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-xxhdpi_oldschool_foreground.webp.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-xxhdpi/oldschool_foreground.webp"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/layout_activity_resumo_frequencia.xml.flat",
+        "source": "com.example.goldschool.app-main-6:/layout/activity_resumo_frequencia.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-xhdpi_oldschool_foreground.webp.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-xhdpi/oldschool_foreground.webp"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/layout_activity_listar_alunos.xml.flat",
+        "source": "com.example.goldschool.app-main-6:/layout/activity_listar_alunos.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-mdpi_oldschool.webp.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-mdpi/oldschool.webp"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-hdpi_oldschool_foreground.webp.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-hdpi/oldschool_foreground.webp"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.example.goldschool.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-anydpi-v26_oldschool_round.xml.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-anydpi-v26/oldschool_round.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-anydpi-v26_oldschool.xml.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-anydpi-v26/oldschool.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-xhdpi_oldschool.webp.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-xhdpi/oldschool.webp"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-xxhdpi_oldschool_round.webp.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-xxhdpi/oldschool_round.webp"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-mdpi_oldschool_round.webp.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-mdpi/oldschool_round.webp"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/layout_activity_cadastro_aluno.xml.flat",
+        "source": "com.example.goldschool.app-main-6:/layout/activity_cadastro_aluno.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-xxxhdpi_oldschool_round.webp.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-xxxhdpi/oldschool_round.webp"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-xxxhdpi_oldschool_foreground.webp.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-xxxhdpi/oldschool_foreground.webp"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-hdpi_oldschool_round.webp.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-hdpi/oldschool_round.webp"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/layout_item_frequencia.xml.flat",
+        "source": "com.example.goldschool.app-main-6:/layout/item_frequencia.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-xhdpi_oldschool_round.webp.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-xhdpi/oldschool_round.webp"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/layout_item_aluno.xml.flat",
+        "source": "com.example.goldschool.app-main-6:/layout/item_aluno.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-mdpi_oldschool_foreground.webp.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-mdpi/oldschool_foreground.webp"
+    },
+    {
+        "merged": "com.example.goldschool.app-merged_res-4:/mipmap-xxxhdpi_oldschool.webp.flat",
+        "source": "com.example.goldschool.app-main-6:/mipmap-xxxhdpi/oldschool.webp"
+    }
+]

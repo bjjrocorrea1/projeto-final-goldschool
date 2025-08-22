@@ -1,0 +1,13 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Button android:id="@+id/btnCadastroAluno" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cadastrar Aluno" />
+    <Button android:id="@+id/btnAlunos" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Listar Alunos" android:layout_marginTop="12dp"/>
+    <Button android:id="@+id/btnRegistrarFrequencia" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Registrar Frequência" android:layout_marginTop="12dp"/>
+    <Button android:id="@+id/btnListarFrequencias" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Listar Frequências" android:layout_marginTop="12dp"/>
+    <Button android:id="@+id/btnResumo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Resumo de Frequência" android:layout_marginTop="12dp"/>
+</LinearLayout>

@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.example.goldschool.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.example.goldschool.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-mergeDebugResources-3:/layout/activity_resumo_frequencia.xml",
+        "source": "com.example.goldschool.app-main-6:/layout/activity_resumo_frequencia.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-mergeDebugResources-3:/layout/activity_listar_alunos.xml",
+        "source": "com.example.goldschool.app-main-6:/layout/activity_listar_alunos.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-mergeDebugResources-3:/layout/item_aluno_presenca.xml",
+        "source": "com.example.goldschool.app-main-6:/layout/item_aluno_presenca.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-mergeDebugResources-3:/layout/activity_cadastro_aluno.xml",
+        "source": "com.example.goldschool.app-main-6:/layout/activity_cadastro_aluno.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-mergeDebugResources-3:/layout/item_aluno.xml",
+        "source": "com.example.goldschool.app-main-6:/layout/item_aluno.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-mergeDebugResources-3:/layout/item_frequencia.xml",
+        "source": "com.example.goldschool.app-main-6:/layout/item_frequencia.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-mergeDebugResources-3:/layout/activity_registrar_frequencia.xml",
+        "source": "com.example.goldschool.app-main-6:/layout/activity_registrar_frequencia.xml"
+    },
+    {
+        "merged": "com.example.goldschool.app-mergeDebugResources-3:/layout/activity_frequencia_list.xml",
+        "source": "com.example.goldschool.app-main-6:/layout/activity_frequencia_list.xml"
+    }
+]

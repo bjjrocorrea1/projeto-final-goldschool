@@ -1,0 +1,4 @@
+com.example.goldschool.test.app-androidTest-0 C:\Projeto\GoldSchool\app\build\generated\res\resValues\androidTest\debug
+com.example.goldschool.test.app-mergeDebugAndroidTestResources-1 C:\Projeto\GoldSchool\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.goldschool.test.app-mergeDebugAndroidTestResources-2 C:\Projeto\GoldSchool\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.goldschool.test.app-merged_res-3 C:\Projeto\GoldSchool\app\build\intermediates\merged_res\debugAndroidTest

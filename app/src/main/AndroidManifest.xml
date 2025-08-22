@@ -1,0 +1,25 @@
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:allowBackup="true"
+        android:label="GoldSchool"
+        android:icon="@mipmap/oldschool"
+        android:roundIcon="@mipmap/oldschool"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GoldSchool">
+        <activity android:name=".activities.CadastroAlunoActivity" />
+        <activity android:name=".activities.ListarAlunosActivity" />
+        <activity android:name=".activities.RegistrarFrequenciaPorTreinoActivity" />
+        <activity android:name=".activities.FrequenciaListActivity" />
+        <activity android:name=".activities.ResumoFrequenciaActivity" />
+        <activity
+            android:name=".activities.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+</manifest>
